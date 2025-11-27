@@ -1,0 +1,556 @@
+{
+    "projectFileVersion": "2025-05-15-preview",
+    "stringIndexType": "Utf16CodeUnit",
+    "metadata": {
+        "projectKind": "Conversation",
+        "settings": {
+            "confidenceThreshold": 0,
+            "normalizeCasing": false,
+            "augmentDiacritics": false
+        },
+        "projectName": "FoodOrderBot",
+        "multilingual": true,
+        "description": "It is a food ordering chatbot which guides you in ordering your food.",
+        "language": "en-us"
+    },
+    "assets": {
+        "projectKind": "Conversation",
+        "intents": [
+            {
+                "category": "None",
+                "description": "Used when the user's input doesn't match any known intent or is out of scope."
+            },
+            {
+                "category": "Welcome Intent"
+            },
+            {
+                "category": "OrderFood"
+            },
+            {
+                "category": "Getting Phone Number"
+            },
+            {
+                "category": "Bye Intent"
+            },
+            {
+                "category": "Select food"
+            }
+        ],
+        "entities": [
+            {
+                "category": "food",
+                "compositionSetting": "combineComponents",
+                "requiredComponents": [
+                    "learned"
+                ]
+            },
+            {
+                "category": "number",
+                "compositionSetting": "combineComponents",
+                "prebuilts": [
+                    {
+                        "category": "Phone Number"
+                    }
+                ],
+                "requiredComponents": [
+                    "learned",
+                    "prebuilts"
+                ]
+            }
+        ],
+        "utterances": [
+            {
+                "text": "my mom's phone number is 3465786987",
+                "language": "en-us",
+                "intent": "Getting Phone Number",
+                "entities": [
+                    {
+                        "category": "number",
+                        "offset": 25,
+                        "length": 10
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "my dad's phone number is 3467589678",
+                "language": "en-us",
+                "intent": "Getting Phone Number",
+                "entities": [
+                    {
+                        "category": "number",
+                        "offset": 25,
+                        "length": 10
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "i will mention my mom's and dad's phone number 4758968970 and 4857896098",
+                "language": "en-us",
+                "intent": "Getting Phone Number",
+                "entities": [
+                    {
+                        "category": "number",
+                        "offset": 47,
+                        "length": 10
+                    },
+                    {
+                        "category": "number",
+                        "offset": 62,
+                        "length": 10
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "i will mention two phone numbers 3674837589 and 3746789387",
+                "language": "en-us",
+                "intent": "Getting Phone Number",
+                "entities": [
+                    {
+                        "category": "number",
+                        "offset": 33,
+                        "length": 10
+                    },
+                    {
+                        "category": "number",
+                        "offset": 48,
+                        "length": 10
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "make sure to add a roti and a paneer butter masala to the cart",
+                "language": "en-us",
+                "intent": "OrderFood",
+                "entities": [
+                    {
+                        "category": "food",
+                        "offset": 19,
+                        "length": 4
+                    },
+                    {
+                        "category": "food",
+                        "offset": 30,
+                        "length": 20
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "my other number is 3647827368",
+                "language": "en-us",
+                "intent": "Getting Phone Number",
+                "entities": [
+                    {
+                        "category": "number",
+                        "offset": 19,
+                        "length": 10
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "this is my other number 3647827368",
+                "language": "en-us",
+                "intent": "Getting Phone Number",
+                "entities": [
+                    {
+                        "category": "number",
+                        "offset": 24,
+                        "length": 10
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "contact this number 3746837948",
+                "language": "en-us",
+                "intent": "Getting Phone Number",
+                "entities": [
+                    {
+                        "category": "number",
+                        "offset": 20,
+                        "length": 10
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "and my number is 2738746573",
+                "language": "en-us",
+                "intent": "Getting Phone Number",
+                "entities": [
+                    {
+                        "category": "number",
+                        "offset": 17,
+                        "length": 10
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "2837928376",
+                "language": "en-us",
+                "intent": "Getting Phone Number",
+                "entities": [
+                    {
+                        "category": "number",
+                        "offset": 0,
+                        "length": 10
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "2367837849",
+                "language": "en-us",
+                "intent": "Getting Phone Number",
+                "entities": [
+                    {
+                        "category": "number",
+                        "offset": 0,
+                        "length": 10
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "i want five fried chickens with a pepsi",
+                "language": "en-us",
+                "intent": "OrderFood",
+                "entities": [
+                    {
+                        "category": "food",
+                        "offset": 12,
+                        "length": 14
+                    },
+                    {
+                        "category": "food",
+                        "offset": 34,
+                        "length": 5
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "can i get a biriyani with a lemon mojito",
+                "language": "en-us",
+                "intent": "OrderFood",
+                "entities": [
+                    {
+                        "category": "food",
+                        "offset": 12,
+                        "length": 8
+                    },
+                    {
+                        "category": "food",
+                        "offset": 28,
+                        "length": 12
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "it was a good experience ",
+                "language": "en-us",
+                "intent": "Bye Intent",
+                "entities": [],
+                "dataset": "Train"
+            },
+            {
+                "text": "the process was smooth thank you",
+                "language": "en-us",
+                "intent": "Bye Intent",
+                "entities": [],
+                "dataset": "Train"
+            },
+            {
+                "text": "hope the food arrives within time",
+                "language": "en-us",
+                "intent": "Bye Intent",
+                "entities": [],
+                "dataset": "Train"
+            },
+            {
+                "text": "the food was delicious thank you",
+                "language": "en-us",
+                "intent": "Bye Intent",
+                "entities": [],
+                "dataset": "Train"
+            },
+            {
+                "text": "thank you i have received my food",
+                "language": "en-us",
+                "intent": "Bye Intent",
+                "entities": [],
+                "dataset": "Train"
+            },
+            {
+                "text": "hi i want to order some food",
+                "language": "en-us",
+                "intent": "Welcome Intent",
+                "entities": [],
+                "dataset": "Train"
+            },
+            {
+                "text": "holla",
+                "language": "en-us",
+                "intent": "Welcome Intent",
+                "entities": [],
+                "dataset": "Train"
+            },
+            {
+                "text": "howdy",
+                "language": "en-us",
+                "intent": "Welcome Intent",
+                "entities": [],
+                "dataset": "Train"
+            },
+            {
+                "text": "i want to order a food",
+                "language": "en-us",
+                "intent": "Welcome Intent",
+                "entities": [],
+                "dataset": "Train"
+            },
+            {
+                "text": "thank you",
+                "language": "en-us",
+                "intent": "Bye Intent",
+                "entities": [],
+                "dataset": "Train"
+            },
+            {
+                "text": "what is today's special",
+                "language": "en-us",
+                "intent": "Select food",
+                "entities": [],
+                "dataset": "Train"
+            },
+            {
+                "text": "what is your special course in your menu",
+                "language": "en-us",
+                "intent": "Select food",
+                "entities": [],
+                "dataset": "Train"
+            },
+            {
+                "text": "do u have cold beverages",
+                "language": "en-us",
+                "intent": "Select food",
+                "entities": [],
+                "dataset": "Train"
+            },
+            {
+                "text": "can you give me the list of food items you have",
+                "language": "en-us",
+                "intent": "Select food",
+                "entities": [],
+                "dataset": "Train"
+            },
+            {
+                "text": "is there hot beverages in your menu",
+                "language": "en-us",
+                "intent": "Select food",
+                "entities": [],
+                "dataset": "Train"
+            },
+            {
+                "text": "what is available now",
+                "language": "en-us",
+                "intent": "Select food",
+                "entities": [],
+                "dataset": "Train"
+            },
+            {
+                "text": "give me the menu",
+                "language": "en-us",
+                "intent": "Select food",
+                "entities": [],
+                "dataset": "Train"
+            },
+            {
+                "text": "tell me what and all foods are available",
+                "language": "en-us",
+                "intent": "Select food",
+                "entities": [],
+                "dataset": "Train"
+            },
+            {
+                "text": "my phone number is 4657839278",
+                "language": "en-us",
+                "intent": "Getting Phone Number",
+                "entities": [
+                    {
+                        "category": "number",
+                        "offset": 19,
+                        "length": 10
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "this is my phone number 2763547863",
+                "language": "en-us",
+                "intent": "Getting Phone Number",
+                "entities": [
+                    {
+                        "category": "number",
+                        "offset": 24,
+                        "length": 10
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "1234567890",
+                "language": "en-us",
+                "intent": "Getting Phone Number",
+                "entities": [
+                    {
+                        "category": "number",
+                        "offset": 0,
+                        "length": 10
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "9734839209 is my phone number",
+                "language": "en-us",
+                "intent": "Getting Phone Number",
+                "entities": [
+                    {
+                        "category": "number",
+                        "offset": 0,
+                        "length": 10
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "i need a loaded chicken fries bowl with a diet coke",
+                "language": "en-us",
+                "intent": "OrderFood",
+                "entities": [
+                    {
+                        "category": "food",
+                        "offset": 9,
+                        "length": 20
+                    },
+                    {
+                        "category": "food",
+                        "offset": 42,
+                        "length": 9
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "i want a mini tiffin and one coffee",
+                "language": "en-us",
+                "intent": "OrderFood",
+                "entities": [
+                    {
+                        "category": "food",
+                        "offset": 9,
+                        "length": 11
+                    },
+                    {
+                        "category": "food",
+                        "offset": 29,
+                        "length": 6
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "I'm in the mood for a salad.",
+                "language": "en-us",
+                "intent": "OrderFood",
+                "entities": [
+                    {
+                        "category": "food",
+                        "offset": 22,
+                        "length": 5
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "Add some sushi to my cart",
+                "language": "en-us",
+                "intent": "OrderFood",
+                "entities": [
+                    {
+                        "category": "food",
+                        "offset": 9,
+                        "length": 5
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "Can I get a cheeseburger and fries?",
+                "language": "en-us",
+                "intent": "OrderFood",
+                "entities": [
+                    {
+                        "category": "food",
+                        "offset": 12,
+                        "length": 12
+                    },
+                    {
+                        "category": "food",
+                        "offset": 29,
+                        "length": 5
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "I want to order a large pepperoni pizza",
+                "language": "en-us",
+                "intent": "OrderFood",
+                "entities": [
+                    {
+                        "category": "food",
+                        "offset": 18,
+                        "length": 21
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "ok now order a biriyani for me",
+                "language": "en-us",
+                "intent": "OrderFood",
+                "entities": [
+                    {
+                        "category": "food",
+                        "offset": 15,
+                        "length": 8
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "Hello",
+                "language": "en-us",
+                "intent": "Welcome Intent",
+                "entities": [],
+                "dataset": "Train"
+            },
+            {
+                "text": "Hi",
+                "language": "en-us",
+                "intent": "Welcome Intent",
+                "entities": [],
+                "dataset": "Train"
+            }
+        ]
+    }
+}
